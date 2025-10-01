@@ -1,7 +1,7 @@
 # Byway
 # BywayCreate
 
-**BywayCreate** is a full-stack web application built with **React.js, Node.js, Express.js, and MongoDB**. It provides a platform for [insert short purpose here, e.g. “managing projects, users, and resources with real-time updates”].  
+**BywayCreate** is a full-stack web application for courses and learning purposes built with **React.js, Node.js, Express.js, and MongoDB**. It provides a platform for [insert short purpose here, e.g. “managing projects, users, and resources with real-time updates”].  
 
 ---
 
