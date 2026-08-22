@@ -2,6 +2,8 @@ const COURSE_STATUS = {
   ACTIVE: "active",
   INACTIVE: "inactive",
   INACTIVE: "inactive used",
+  INACTIVE: "inactive withdraw",
+
   PENDING: "pending",
 };
 
