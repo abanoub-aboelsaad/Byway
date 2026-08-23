@@ -5,6 +5,7 @@ const COURSE_STATUS = {
   INACTIVE: "inactive withdraw",
   PENDING: "pending",
   INACTIVE: "inactive test",
+   INACTIVE: "inactive test2"
 };
 
 const USER_ROLES = {
